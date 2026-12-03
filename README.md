@@ -1,8 +1,20 @@
+<div align="center">
+
 # Is Bitcoin the New Gold?
 
-## A simulation-based comparison of safe-haven properties against VIX shocks
+**A simulation-based comparison of safe-haven properties against VIX shocks.**
+
+`Time series · Student-t copulas · Monte Carlo simulation`
+
+[Methods](#data-and-methods) · [Results](#reported-results) · [Run](#run-the-analysis)
+
+</div>
+
+---
 
 This project compares gold and Bitcoin during market stress using GLD, BTC-USD and the CBOE Volatility Index (VIX). It combines descriptive statistics, rolling correlations, Student-t copulas and regime-conditioned Monte Carlo simulations.
+
+> **At a glance:** Compare Bitcoin and gold during changes in market stress, then explore simulated downside risk across VIX regimes. Findings describe the selected sample and modelling assumptions.
 
 ## Data and methods
 
@@ -28,7 +40,11 @@ Bitcoin had substantially larger simulated downside and stronger negative associ
 
 ![Rolling correlation](figures/fig3_corr_scatter.png)
 
+<p align="center"><sub>Dependence with changes in VIX varies over time and across assets.</sub></p>
+
 ![Monte Carlo scenarios](figures/fig5_monte_carlo.png)
+
+<p align="center"><sub>Simulated scenarios illustrate modelled uncertainty; they are not forecasts of actual returns.</sub></p>
 
 ## Limitations
 
